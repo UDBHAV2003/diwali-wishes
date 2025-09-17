@@ -1,0 +1,228 @@
+
+body {
+  margin: 0;
+}
+html{
+  /* font-size: 32px; */
+}
+.jhalar {
+  width: 220px;
+  margin-bottom: -180px;
+}
+.hero {
+  /* min-height: 100vh; */
+  background-color: #f99501;
+  background-image: url(orange-backdrop.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero p {
+  font-family: "Salsa", cursive;
+  /* font-size: 46px; */
+  max-width: 550px;
+  /* margin-left: 15rem; */
+
+  /* font-weight: 400; */
+
+  font-size: 46px;
+  
+}
+
+.audiop {
+  margin-left: 15rem;
+  
+  
+}
+
+audio::-webkit-media-controls-panel {
+  background-color: #fbd8a4;
+  color: #000;
+}
+
+.audio-container {
+  background-color: #fbd8a4;
+  max-width: max-content;
+  border-radius: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 20px;
+}
+.horizontal-line{
+  height: 2px;
+  width: 468px;
+  background-color: #fbd8a4;
+  /* margin-top: 1em; this is part  */
+}
+.horizontal-divider{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:12px;
+  max-width: 800px;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+}
+
+.circle{
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+  background-color: #fbd8a4;
+  
+  flex-shrink: 0;
+
+}
+
+
+
+
+
+.laxmiji-ganeshji{
+  max-width: 900px;
+  width: 100%;
+  display: block;
+  margin-inline: auto;
+  
+  
+
+}
+
+.laxmi-ganesh {
+  background-color: #f99501;
+  padding-block: 1em;
+  padding-inline: 1rem;
+  font-family:Style Script,cursive;
+  font-size: 24px;
+  text-align: center;
+ /* font-weight: 400;  baad me isye dekhna hai */
+}
+.laxmi-ganesh h2{
+  font-weight: 400;
+}
+.white-card-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+
+}
+.little-girl{
+  max-width: 260px;
+  margin-left: -5rem;
+}
+
+.white-card {
+  max-width: 500px;
+  background-color: white;
+  padding: 4rem;
+  border-radius: 24px;
+
+}
+.white-card p{
+  font-size: 2rem;
+  font-family: "Salsa", cursive;
+}
+.laxmi-ganesh-card{
+  background-color: #fff;
+  padding: 4rem;
+  border-radius: 24px;
+  max-width: 782px;
+  display: flex;
+  margin-inline: auto;
+}
+.laxmi-ganesh-card img{
+  width: 50%;
+}
+.text {
+  text-align:left ;
+  max-width: 900px;
+  margin-inline: auto;
+  /* padding-block: 4rem;
+  padding-left: 0;
+  padding-right: 8rem; */
+  
+
+
+}
+.text p{
+  font-family: salsa;
+}
+.my-name{
+  text-align: right;
+  font-size: 14px;
+}
+span{
+  font-family: style script;
+  color: white;
+  
+}
+
+
+
+/* 
+.laxmi-ganesh p{
+  font-size:100%;
+}  baad me dekhenge  */
+
+
+
+@media (max-width : 840px) {
+  .deepak1 {
+    display: block;
+    margin-left: auto;
+  }
+
+  .Soulful,
+  .playing,
+  .deepak2 {
+    display: none;
+  }
+
+  .audiop {
+    margin-left: 12rem;
+    /* padding: 10px; */
+  }
+  .hero p{
+    font-size: 32px;
+  }
+  .white-card p{
+    font-size: 1.25rem;
+    /* font-family: "Salsa", cursive; */
+  }
+  .white-card{
+    padding-block: 1rem ;
+    padding: 2rem;
+    ;
+  }
+  .little-girl{
+    max-width: 160px;
+    /* margin-left: -5rem; */
+  }
+  .laxmi-ganesh-card{
+    padding: 2rem;
+  }
+  span{
+    font-family: salsa;
+    color: aqua;
+  }
+ 
+ 
+
+
+
+}
+@media (max-width : 540px) {
+  .audiop {
+    margin-left: 0.5rem;
+  }
+  .deepak1{
+    width: 100%;
+    max-width: 280px;
+  }
+  .white-card p{
+    font-size: 1rem;
+  }
+  
+
+}
